@@ -1,0 +1,4 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tesla sign-in code</title>
+<style>body{font-family:-apple-system,sans-serif;padding:24px;max-width:600px;margin:auto}code{display:block;word-break:break-all;background:#eee;padding:12px;border-radius:8px;font-size:15px}button{margin-top:16px;font-size:18px;padding:12px 20px;border-radius:10px}</style></head>
+<body><h2>Copy this code</h2><p>Paste it into the form in Grok Bot. It expires in a few minutes.</p><code id="c"></code><button onclick="navigator.clipboard.writeText(document.getElementById('c').textContent).then(()=>this.textContent='Copied')">Copy code</button>
+<script>var p=new URLSearchParams(location.search);document.getElementById('c').textContent=p.get('code')||('No code. '+(p.get('error_description')||p.get('error')||''));history.replaceState(null,'',location.pathname);</script></body></html>
